@@ -1,4 +1,4 @@
-# Cristian Bellmunt
+![Cristian Bellmunt · Sistemas y automatización](./assets/cabecera.svg)
 
 Me gusta entender cómo se trabaja antes de proponer una herramienta. Vengo del soporte técnico, de resolver incidencias y trabajar directamente con los equipos y con las personas que los utilizan. De ahí viene también mi interés por la automatización: cuando una tarea se repite, suelo acabar buscando una forma más cómoda de hacerla.
 
