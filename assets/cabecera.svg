@@ -1,30 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="100"
-     viewBox="0 0 840 100" role="img" aria-labelledby="titulo">
-  <title id="titulo">Cristian Bellmunt · Sistemas y automatización</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="128"
+     viewBox="0 0 840 128" role="img" aria-labelledby="title description">
+  <title id="title">Cristian Bellmunt · Sistemas y automatización</title>
+  <desc id="description">Cuatro líneas convergen en una sola salida sobre un fondo esmeralda oscuro.</desc>
 
-  <rect x="1" y="1" width="838" height="98" rx="12"
-        fill="#101820" stroke="#30414b"/>
-  <rect x="24" y="26" width="3" height="48" rx="1.5" fill="#79d8be"/>
+  <defs>
+    <linearGradient id="forest" x1="0" y1="0" x2="1" y2="0"
+                    gradientUnits="objectBoundingBox">
+      <stop stop-color="#0b211c"/>
+      <stop offset=".58" stop-color="#10372c"/>
+      <stop offset="1" stop-color="#124637"/>
+    </linearGradient>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="0.85" fill="#8fc8ad" opacity=".28"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect x="1" y="1" width="838" height="126" rx="12"/>
+    </clipPath>
+  </defs>
 
-  <g font-family="system-ui, sans-serif">
-    <text x="44" y="48" fill="#f1f5f7" font-size="31" font-weight="650">
-      Cristian Bellmunt
-    </text>
-    <text x="45" y="73" fill="#b6c8cf" font-size="17">
-      Sistemas y automatización
-    </text>
-  </g>
+  <g clip-path="url(#frame)">
+    <rect width="840" height="128" fill="url(#forest)"/>
+    <rect x="532" width="308" height="128" fill="url(#grid)"/>
 
-  <g fill="none" stroke="#395562" stroke-width="2">
-    <path d="M602 50h58l36-28h78"/>
-    <path d="M660 50h135"/>
-    <path d="M660 50l36 28h78"/>
+    <g fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M553 26 H604 L626 48 H657 L673 64" stroke="#528d73"/>
+      <path d="M578 48 H611 L627 64 H673" stroke="#91be9e"/>
+      <path d="M552 84 H613 L633 64 H673" stroke="#6fae8e"/>
+      <path d="M579 103 H635 L674 64" stroke="#528d73"/>
+      <path d="M673 64 H785" stroke="#bce3bd" stroke-width="2.6"/>
+    </g>
+    <g fill="#123a2d" stroke="#86b69b" stroke-width="1.6">
+      <circle cx="553" cy="26" r="3"/>
+      <circle cx="578" cy="48" r="3"/>
+      <circle cx="552" cy="84" r="3"/>
+      <circle cx="579" cy="103" r="3"/>
+    </g>
+    <circle cx="785" cy="64" r="8" fill="#153f32" stroke="#bce3bd" stroke-width="1.5"/>
+    <circle cx="785" cy="64" r="2.6" fill="#d9efd2"/>
+
+    <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+      <text x="34" y="62" fill="#f3f5ec" font-size="39" font-weight="650"
+            letter-spacing="-1.4">Cristian Bellmunt</text>
+      <text x="36" y="92" fill="#b9d6c6" font-size="19"
+            letter-spacing=".2">Sistemas y automatización</text>
+    </g>
   </g>
-  <g fill="#101820" stroke="#79d8be" stroke-width="2">
-    <circle cx="602" cy="50" r="4"/>
-    <circle cx="660" cy="50" r="6"/>
-    <circle cx="774" cy="22" r="4"/>
-    <circle cx="795" cy="50" r="4"/>
-    <circle cx="774" cy="78" r="4"/>
-  </g>
+  <rect x="1" y="1" width="838" height="126" rx="12"
+        fill="none" stroke="#35604e"/>
 </svg>
