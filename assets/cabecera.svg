@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="100"
+     viewBox="0 0 840 100" role="img" aria-labelledby="titulo">
+  <title id="titulo">Cristian Bellmunt · Sistemas y automatización</title>
+
+  <rect x="1" y="1" width="838" height="98" rx="12"
+        fill="#101820" stroke="#30414b"/>
+  <rect x="24" y="26" width="3" height="48" rx="1.5" fill="#79d8be"/>
+
+  <g font-family="system-ui, sans-serif">
+    <text x="44" y="48" fill="#f1f5f7" font-size="31" font-weight="650">
+      Cristian Bellmunt
+    </text>
+    <text x="45" y="73" fill="#b6c8cf" font-size="17">
+      Sistemas y automatización
+    </text>
+  </g>
+
+  <g fill="none" stroke="#395562" stroke-width="2">
+    <path d="M602 50h58l36-28h78"/>
+    <path d="M660 50h135"/>
+    <path d="M660 50l36 28h78"/>
+  </g>
+  <g fill="#101820" stroke="#79d8be" stroke-width="2">
+    <circle cx="602" cy="50" r="4"/>
+    <circle cx="660" cy="50" r="6"/>
+    <circle cx="774" cy="22" r="4"/>
+    <circle cx="795" cy="50" r="4"/>
+    <circle cx="774" cy="78" r="4"/>
+  </g>
+</svg>
